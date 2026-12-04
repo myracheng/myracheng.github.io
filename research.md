@@ -16,7 +16,7 @@ For a full list, see [Google Scholar](https://scholar.google.com/citations?user=
 
 3. Stephane Hatgis-Kessell, Myra Cheng, Xiaoxuan Hou, Qian Hu, Rahul Gupta, Natasha Jaques, and Emma Brunskill. [Mitigating Social Sycophancy via Pluralistic Preference Optimization.](https://arxiv.org/abs/2610.02568) Preprint.
 
-### Measuring Sycophancy + Impacts
+### Measuring Sycophancy
 
 3. Myra Cheng, Cinoo Lee, Pranav Khadpe, Sunny Yu, Dyllan Han, Dan Jurafsky. [Sycophantic AI Decreases Prosocial Intentions and
 Promotes Dependence.](https://www.science.org/doi/10.1126/science.aec8352) _Science_, 2026.  
@@ -27,7 +27,7 @@ Promotes Dependence.](https://www.science.org/doi/10.1126/science.aec8352) _Scie
 Sycophancy in LLMs.](https://arxiv.org/pdf/2505.13995) ICLR 2026. <span class="subline">[[code]](https://github.com/myracheng/elephant)</span>  
 <span class="subline">Press: [MIT Technology Review](https://www.technologyreview.com/2025/05/30/1117551/this-benchmark-used-reddits-aita-to-test-how-much-ai-models-suck-up-to-us/), [NPR](https://www.npr.org/2025/08/05/nx-s1-5490447/ai-chatgpt-couples-therapy-advice), and [VentureBeat](https://venturebeat.com/ai/after-gpt-4o-backlash-researchers-benchmark-models-on-moral-endorsement-find-sycophancy-persists-across-the-board/).</span>
 
-5. Viswonathan Manoranjan, Andrea Mock, Myra Cheng, Lujain Ibrahim, Andrew Coyne, Junyi Jessy Li, and Desmond C. Ong. [The Patient Is Always Right? Evaluating Sycophancy in Medical Diagnosis with Graded Patient Beliefs.](https://arxiv.org/abs/2610.34013)
+5. Viswonathan Manoranjan, Andrea Mock, Myra Cheng, Lujain Ibrahim, Andrew Coyne, Junyi Jessy Li, and Desmond C. Ong. [The Patient Is Always Right? Evaluating Sycophancy in Medical Diagnosis with Graded Patient Beliefs.](https://arxiv.org/abs/2610.34013) Preprint.
    
 4. Li Lucy, Myra Cheng, Svenja Guhr, Kabir Ahuja, Orevaoghene Ahia, Sameep Chattopadhyay, Yike Wang, Valentin Hofmann, Noah A. Smith, and Yulia Tsvetkov. [Pushback in a Haystack: Language Models Respond to Factual Errors Ambiguously and Ineffectively.](https://arxiv.org/abs/2610.17703
 ) Preprint.
