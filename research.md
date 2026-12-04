@@ -30,7 +30,7 @@ Sycophancy in LLMs.](https://arxiv.org/pdf/2505.13995) ICLR 2026. <span class="s
 5. Viswonathan Manoranjan, Andrea Mock, Myra Cheng, Lujain Ibrahim, Andrew Coyne, Junyi Jessy Li, and Desmond C. Ong. [The Patient Is Always Right? Evaluating Sycophancy in Medical Diagnosis with Graded Patient Beliefs.](https://arxiv.org/abs/2610.34013)
    
 4. Li Lucy, Myra Cheng, Svenja Guhr, Kabir Ahuja, Orevaoghene Ahia, Sameep Chattopadhyay, Yike Wang, Valentin Hofmann, Noah A. Smith, and Yulia Tsvetkov. [Pushback in a Haystack: Language Models Respond to Factual Errors Ambiguously and Ineffectively.](https://arxiv.org/abs/2610.17703
-). Preprint.
+) Preprint.
 
 5. Lujain Ibrahim, Franziska Sofia Hafner, Myra Cheng, Cinoo Lee, Rebecca Anselmetti, Robb Willer, Luc Rocher,   Diyi Yang.
 [Sycophantic AI makes human interaction feel more effortful and less satisfying over time.](https://arxiv.org/abs/2605.07912) Preprint.
