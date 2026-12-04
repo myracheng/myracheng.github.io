@@ -4,7 +4,7 @@
 [Sycophancy](#sycophancy) ·
 [Anthropomorphic AI](#anthropomorphic-ai-outputs) ·
 [AI discourse, public perceptions, & research practices](#ai-discourse) ·
-[Caricatures, stereotypes and bias](#caricatures-stereotypes-and-bias)  
+[Caricatures, stereotypes & bias](#caricature)  
 For a full list, see [Google Scholar](https://scholar.google.com/citations?user=gaslQl8AAAAJ&hl=en)!
 
 ### Cognitive offloading to AI
@@ -65,8 +65,8 @@ benefits LLM research.](https://arxiv.org/pdf/2502.09192) ACL 2026.
 10. Myra Cheng, Kristina Gligorić, Tiziano Piccardi, Dan Jurafsky. [AnthroScore: A Computational Linguistic Measure of Anthropomorphism.](https://arxiv.org/pdf/2402.02056.pdf) EACL 2024. <span class="subline">[[website]](http://anthroscore.stanford.edu/)  [[slides]](anthroslides.pdf) [[code]](https://github.com/myracheng/AnthroScore)</span>  
 <span class="subline">
 Press: [Scientific American](https://www.scientificamerican.com/article/can-ai-replace-human-research-participants-these-scientists-see-risks/) and [New Scientist](https://www.newscientist.com/article/2417992-researchers-increasingly-view-tech-as-having-human-like-qualities/).</span>
-
-### Caricatures, Stereotypes, and Bias
+<a id="caricature"></a>
+### Caricatures, Stereotypes, & Bias
 12. Myra Cheng, Tiziano Piccardi, Diyi Yang. [CoMPosT: Characterizing and Evaluating Caricature in LLM Simulations.](https://arxiv.org/pdf/2310.11501.pdf) EMNLP 2023. <span class="subline">[[poster]](compost_poster.pdf) [[code]](https://github.com/myracheng/lm_caricature)</span>
 
 13. Myra Cheng, Esin Durmus, Dan Jurafsky. [Marked Personas: Using Natural Language Prompts to Measure Stereotypes in Language Models.](https://arxiv.org/pdf/2305.18189.pdf) ACL 2023. <span class="subline">[[slides]](marked_slides.pdf)  [[code]](https://github.com/myracheng/markedpersonas)</span>  
