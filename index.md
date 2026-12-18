@@ -10,15 +10,17 @@ I am advised by <a href="https://web.stanford.edu/~jurafsky">Dan Jurafsky</a> an
 My email is myra [at] cs [dot] stanford [dot] edu. If you are a student interested in working with me, please reach out via email and/or fill out [this form](https://forms.gle/EHnZS7srAc2D2wL77)!
 
 ### Updates
-**October 2026**: New [preprint on how people turn to LLMs as oracles](https://arxiv.org/pdf/2609.14849) 🔮 covered by the [NYTimes](https://www.nytimes.com/2026/10/18/briefing/the-chatbot-oracle.html)! And presenting [Verbalized Assumptions](https://arxiv.org/pdf/2604.03058) - our framework to steer LLMs' assumptions about users - at COLM!
+**December 2026**: [LLMs as Oracles](https://arxiv.org/pdf/2609.14849) 🔮 accepted to CHI ([NYTimes coverage](https://www.nytimes.com/2026/10/18/briefing/the-chatbot-oracle.html)), [Pluralistic Preference Optimization](https://arxiv.org/pdf/2610.02568) and [viewing sycophancy through the lens of in-context updating](https://arxiv.org/pdf/2610.28325) accepted to ICLR, and named a Rising Star in EECS (UW) ૮₍ • ᴥ • ₎ა  
 
-**September 2026**: Honored to be named a [MIT Tech Review Innovator Under 35](https://ter.li/g2sgc7c6), Rising Star in Data Science, and Caltech EAS Trailblazer 😯
+**October 2026**: Presenting [Verbalized Assumptions](https://arxiv.org/pdf/2604.03058) - our framework to surface and steer LLMs' assumptions about users - at COLM!
+
+**September 2026**: Honored to be named a [MIT Tech Review Innovator Under 35](https://ter.li/g2sgc7c6), Rising Star in Data Science (UChicago), and Caltech EAS Trailblazer 😯
 
 **July 2026**: Presenting papers on [understanding LLM safety failures using pragmatics](https://aclanthology.org/2026.acl-long.736/), [challenging anthropomorphic assumptions](https://aclanthology.org/2026.acl-long.118/) (orals), and [broadening LLM research to non-adopters' needs](https://aclanthology.org/2026.findings-acl.67/) (poster) at ACL!   
 
 **June 2026**: In Seattle visiting [Yulia Tsvetkov's group](https://tsvetshop.github.io/) at UW for the summer!
 
-**March 2026**: Our work on [AI sycophancy](https://www.science.org/doi/10.1126/science.aec8352) is the _Science_ cover story!
+**March 2026**: Our work on [AI sycophancy](https://www.science.org/doi/10.1126/science.aec8352) is the _Science_ cover story! ([AP coverage](https://apnews.com/article/ai-sycophancy-chatbots-science-study-8dc61e69278b661cab1e53d38b4173b6))
 
 **June 2025**: Our paper on how [computer vision powers surveillance](https://www.nature.com/articles/s41586-025-08972-6) is out in _Nature_!
 
