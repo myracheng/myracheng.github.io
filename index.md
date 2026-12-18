@@ -10,7 +10,7 @@ I am advised by <a href="https://web.stanford.edu/~jurafsky">Dan Jurafsky</a> an
 My email is myra [at] cs [dot] stanford [dot] edu. If you are a student interested in working with me, please reach out via email and/or fill out [this form](https://forms.gle/EHnZS7srAc2D2wL77)!
 
 ### Updates
-**December 2026**: [LLMs as Oracles](https://arxiv.org/pdf/2609.14849) 🔮 accepted to CHI ([NYTimes coverage](https://www.nytimes.com/2026/10/18/briefing/the-chatbot-oracle.html)), [Pluralistic Preference Optimization](https://arxiv.org/pdf/2610.02568) and [viewing sycophancy through the lens of in-context updating](https://arxiv.org/pdf/2610.28325) accepted to ICLR, and named a Rising Star in EECS (UW) ૮₍ • ᴥ • ₎ა  
+**December 2026**: [LLMs as Oracles](https://arxiv.org/pdf/2609.14849) 🔮 accepted to CHI ([NYT coverage](https://www.nytimes.com/2026/10/18/briefing/the-chatbot-oracle.html)), [Pluralistic Preference Optimization](https://arxiv.org/pdf/2610.02568) and [viewing sycophancy through the lens of in-context updating](https://arxiv.org/pdf/2610.28325) accepted to ICLR, and named a Rising Star in EECS (UW) ૮₍ • ᴥ • ₎ა  
 
 **October 2026**: Presenting [Verbalized Assumptions](https://arxiv.org/pdf/2604.03058) - our framework to surface and steer LLMs' assumptions about users - at COLM!
 
@@ -20,7 +20,7 @@ My email is myra [at] cs [dot] stanford [dot] edu. If you are a student interest
 
 **June 2026**: In Seattle visiting [Yulia Tsvetkov's group](https://tsvetshop.github.io/) at UW for the summer!
 
-**March 2026**: Our work on [AI sycophancy](https://www.science.org/doi/10.1126/science.aec8352) is the _Science_ cover story! ([AP coverage](https://apnews.com/article/ai-sycophancy-chatbots-science-study-8dc61e69278b661cab1e53d38b4173b6))
+**March 2026**: Our work on [AI sycophancy](https://www.science.org/doi/10.1126/science.aec8352) is the _Science_ cover story! ([AP](https://apnews.com/article/ai-sycophancy-chatbots-science-study-8dc61e69278b661cab1e53d38b4173b6), [NYT](https://www.nytimes.com/2026/03/26/well/mind/ai-chatbots-relationships.html), [Scientific American](https://www.scientificamerican.com/article/ai-chatbots-are-sucking-up-to-you-with-consequences-for-your-relationships/), [NPR](https://www.npr.org/2026/03/26/nx-s1-5760875/ai-affirms-our-own-viewpoints-and-harms-willingness-to-resolve-conflict-study-finds))
 
 **June 2025**: Our paper on how [computer vision powers surveillance](https://www.nature.com/articles/s41586-025-08972-6) is out in _Nature_!
 
