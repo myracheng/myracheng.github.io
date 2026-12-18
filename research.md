@@ -1,6 +1,6 @@
 ## Selected Publications
 [Cognitive offloading](#cognitive-offloading-to-ai) ·
-[Implicit social reasoning for LLM safety](#implicit-social-reasoning-for-llm-safety) ·
+[Implicit social reasoning for LLM safety](#social) ·
 [Sycophancy](#sycophancy) ·
 [Anthropomorphic AI](#anthropomorphic-ai-outputs) ·
 [AI discourse, public perceptions, & research practices](#ai-discourse) ·
@@ -8,16 +8,18 @@
 For a full list, see [Google Scholar](https://scholar.google.com/citations?user=gaslQl8AAAAJ&hl=en)!
 
 ### Cognitive offloading to AI
-1. Myra Cheng\*, Lujain Ibrahim\*, Grace Liu, Michelle S. Lam, Vishakh Padmakumar, Nick Madibekov, Diyi Yang, and Dan Jurafsky. [LLMs as Oracles: How Users Turn to LLMs for Subjective Personal Questions.](https://arxiv.org/abs/2609.14849) Preprint.  
+1. Myra Cheng\*, Lujain Ibrahim\*, Grace Liu, Michelle S. Lam, Vishakh Padmakumar, Nick Madibekov, Diyi Yang, and Dan Jurafsky. [LLMs as Oracles: How Users Turn to LLMs for Subjective Personal Questions.](https://arxiv.org/abs/2609.14849) To appear at CHI 2027.  
 <span class="subline">Press: [New York Times](https://www.nytimes.com/2026/10/18/briefing/the-chatbot-oracle.html)</span>
 
 3. Sunny Yu, Myra Cheng, Ahmad Jabbar, Ilia Sucholutsky, Katherine M. Collins, Dan Jurafsky, Robert D. Hawkins. [The Efficiency-Gain Illusion: People Underestimate the Rate of AI Use and Overestimate Its Benefits on Simple Tasks.](https://arxiv.org/abs/2605.22687) CogSci 2026.
-
-### Implicit social reasoning for LLM safety
+<a id="social"></a>
+### Social reasoning & mechanistic understanding for LLM safety
 1. Myra Cheng, Isabel Sieh, Humishka Zope, Sunny Yu, Lujain Ibrahim, Aryaman Arora, Jared Moore, Desmond Ong, Dan Jurafsky, Diyi Yang. [Verbalizing LLMs' assumptions to explain and control sycophancy.](https://arxiv.org/abs/2604.03058) COLM 2026.
   
 2.  Myra Cheng, Robert D. Hawkins, Dan Jurafsky. [Accommodation and Epistemic Vigilance: A Pragmatic Account of Why LLMs Fail to Challenge Harmful Beliefs.](https://aclanthology.org/2026.acl-long.736/) ACL 2026 (Oral).  
 <span class="subline">Press: [IEEE Spectrum](https://spectrum.ieee.org/ai-sycophancy)</span>
+
+3. Itai Shapira, Myra Cheng, Hadas Orgad. [Is sycophancy a form of in-context updating?](https://arxiv.org/abs/2610.28325) To appear at ICLR 2027.
 
 
 ### Sycophancy
@@ -31,7 +33,7 @@ Promotes Dependence.](https://www.science.org/doi/10.1126/science.aec8352) _Scie
 Sycophancy in LLMs.](https://arxiv.org/pdf/2505.13995) ICLR 2026. <span class="subline">[[code]](https://github.com/myracheng/elephant)</span>  
 <span class="subline">Press: [MIT Technology Review](https://www.technologyreview.com/2025/05/30/1117551/this-benchmark-used-reddits-aita-to-test-how-much-ai-models-suck-up-to-us/), [NPR](https://www.npr.org/2025/08/05/nx-s1-5490447/ai-chatgpt-couples-therapy-advice), and [VentureBeat](https://venturebeat.com/ai/after-gpt-4o-backlash-researchers-benchmark-models-on-moral-endorsement-find-sycophancy-persists-across-the-board/).</span>
 
-3. Stephane Hatgis-Kessell, Myra Cheng, Xiaoxuan Hou, Qian Hu, Rahul Gupta, Natasha Jaques, Emma Brunskill. [Mitigating Social Sycophancy via Pluralistic Preference Optimization.](https://arxiv.org/abs/2610.02568) Preprint.
+3. Stephane Hatgis-Kessell, Myra Cheng, Xiaoxuan Hou, Qian Hu, Rahul Gupta, Natasha Jaques, Emma Brunskill. [Mitigating Social Sycophancy via Pluralistic Preference Optimization.](https://arxiv.org/abs/2610.02568) To appear at ICLR 2027.
   
 5. Viswonathan Manoranjan, Andrea Mock, Myra Cheng, Lujain Ibrahim, Andrew Coyne, Junyi Jessy Li, Desmond C. Ong. [The Patient Is Always Right? Evaluating Sycophancy in Medical Diagnosis with Graded Patient Beliefs.](https://arxiv.org/abs/2610.34013) Preprint.
    
