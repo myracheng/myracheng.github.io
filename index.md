@@ -9,14 +9,14 @@ I am advised by <a href="https://web.stanford.edu/~jurafsky">Dan Jurafsky</a> an
 ### Contact
 My email is myra [at] cs [dot] stanford [dot] edu. If you are a student interested in working with me, please reach out via email and/or fill out [this form](https://forms.gle/EHnZS7srAc2D2wL77)!
 
-### Updates
+### Highlights
 **December 2026**: [LLMs as Oracles](https://arxiv.org/pdf/2609.14849) 🔮 accepted to CHI ([NYT coverage](https://www.nytimes.com/2026/10/18/briefing/the-chatbot-oracle.html)), [Pluralistic Preference Optimization](https://arxiv.org/pdf/2610.02568) and [viewing sycophancy through the lens of in-context updating](https://arxiv.org/pdf/2610.28325) accepted to ICLR, and named a Rising Star in EECS (UW) ૮₍ • ᴥ • ₎ა  
 
 **October 2026**: Presenting [Verbalized Assumptions](https://arxiv.org/pdf/2604.03058) - our framework to surface and steer LLMs' assumptions about users - at COLM!
 
 **September 2026**: Honored to be named a [MIT Tech Review Innovator Under 35](https://ter.li/g2sgc7c6), Rising Star in Data Science (UChicago), and Caltech EAS Trailblazer 😯
 
-**July 2026**: Presenting papers on [understanding LLM safety failures using pragmatics](https://aclanthology.org/2026.acl-long.736/), [challenging anthropomorphic assumptions](https://aclanthology.org/2026.acl-long.118/) (orals), and [broadening LLM research to non-adopters' needs](https://aclanthology.org/2026.findings-acl.67/) (poster) at ACL!   
+**July 2026**: Presenting papers on [understanding LLM safety failures using pragmatics](https://aclanthology.org/2026.acl-long.736/), [challenging anthropomorphic assumptions](https://aclanthology.org/2026.acl-long.118/) (orals), and [broadening LLM research to non-adopters' needs](https://aclanthology.org/2026.findings-acl.67/) at ACL!   
 
 **June 2026**: In Seattle visiting [Yulia Tsvetkov's group](https://tsvetshop.github.io/) at UW for the summer!
 
