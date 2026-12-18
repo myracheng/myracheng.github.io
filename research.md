@@ -1,6 +1,6 @@
 ## Selected Publications
-[Cognitive offloading](#cognitive-offloading-to-ai) ·
-[Implicit social reasoning for LLM safety](#social) ·
+[Cognitive offloading to AI](#cognitive-offloading-to-ai) ·
+[Social reasoning & mechanistic understanding for LLM safety](#social) ·
 [Sycophancy](#sycophancy) ·
 [Anthropomorphic AI](#anthropomorphic-ai-outputs) ·
 [AI discourse, public perceptions, & research practices](#ai-discourse) ·
@@ -12,8 +12,10 @@ For a full list, see [Google Scholar](https://scholar.google.com/citations?user=
 <span class="subline">Press: [New York Times](https://www.nytimes.com/2026/10/18/briefing/the-chatbot-oracle.html)</span>
 
 3. Sunny Yu, Myra Cheng, Ahmad Jabbar, Ilia Sucholutsky, Katherine M. Collins, Dan Jurafsky, Robert D. Hawkins. [The Efficiency-Gain Illusion: People Underestimate the Rate of AI Use and Overestimate Its Benefits on Simple Tasks.](https://arxiv.org/abs/2605.22687) CogSci 2026.
-<a id="social"></a>
+
 ### Social reasoning & mechanistic understanding for LLM safety
+<a id="social"></a>
+
 1. Myra Cheng, Isabel Sieh, Humishka Zope, Sunny Yu, Lujain Ibrahim, Aryaman Arora, Jared Moore, Desmond Ong, Dan Jurafsky, Diyi Yang. [Verbalizing LLMs' assumptions to explain and control sycophancy.](https://arxiv.org/abs/2604.03058) COLM 2026.
   
 2.  Myra Cheng, Robert D. Hawkins, Dan Jurafsky. [Accommodation and Epistemic Vigilance: A Pragmatic Account of Why LLMs Fail to Challenge Harmful Beliefs.](https://aclanthology.org/2026.acl-long.736/) ACL 2026 (Oral).  
@@ -53,8 +55,10 @@ Sycophancy in LLMs.](https://arxiv.org/pdf/2505.13995) ICLR 2026. <span class="s
 4. Myra Cheng, Alicia DeVrio, Lisa Egede, Su Lin Blodgett, Alexandra Olteanu. ["I Am the One and Only, Your Cyber BFF": Understanding the Impact of GenAI Requires Understanding the Impact of Anthropomorphic AI.](https://iclr-blogposts.github.io/2025/blog/anthropomorphic-ai/) ICLR Blogposts 2025.
 
 5. Alicia DeVrio, Myra Cheng, Lisa Egede, Alexandra Olteanu, Su Lin Blodgett. [A Taxonomy of Linguistic Expressions That Contribute To Anthropomorphism of Language Technologies.](https://arxiv.org/abs/2502.09870) CHI 2025.
-<a id="ai-discourse"></a>
+   
 ### AI Discourse, Public Perceptions, & Research Practices
+<a id="ai-discourse"></a>
+
 7. Myra Cheng\*, Angela Y. Lee\*, Kristina Rapuano, Kate Niederhoffer, Alex Liebscher, Jeffrey Hancock. [From tools to thieves: Measuring and understanding public perceptions of AI through crowdsourced metaphors.](https://www.arxiv.org/pdf/2501.18045) FAccT 2025.   
 <span class="subline">Press: [Fortune](https://fortune.com/2025/02/13/chatbot-friends-anthromorphism-competence-stanford-unviversity-study/), [Forbes](https://www.forbes.com/sites/lanceeliot/2025/02/14/why-our-metaphors-about-ai-shape-how-ai-thinks-about-us/), and [New Scientist](https://www.newscientist.com/article/2467435-people-are-starting-to-trust-ai-more-and-view-it-as-more-human-like/).</span>
 
