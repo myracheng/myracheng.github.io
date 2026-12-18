@@ -21,7 +21,7 @@ For a full list, see [Google Scholar](https://scholar.google.com/citations?user=
 2.  Myra Cheng, Robert D. Hawkins, Dan Jurafsky. [Accommodation and Epistemic Vigilance: A Pragmatic Account of Why LLMs Fail to Challenge Harmful Beliefs.](https://aclanthology.org/2026.acl-long.736/) ACL 2026 (Oral).  
 <span class="subline">Press: [IEEE Spectrum](https://spectrum.ieee.org/ai-sycophancy)</span>
 
-3. Itai Shapira, Myra Cheng, Hadas Orgad. [Is sycophancy a form of in-context updating?](https://arxiv.org/abs/2610.28325) To appear at ICLR 2027.
+3. Itai Shapira, Myra Cheng, Hadas Orgad. [Is Sycophancy a Form of In-context Updating?](https://arxiv.org/abs/2610.28325) To appear at ICLR 2027.
 
 
 ### Sycophancy
